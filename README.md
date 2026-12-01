@@ -13,7 +13,8 @@ Hola, 👋 I'm Myst, I'm currently working on a python reedition of the hunger g
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ### Sunrise on the reaping quote
-![](https://vercel.app)
+![Quote](https://demolab.com)
+
 
 
 
