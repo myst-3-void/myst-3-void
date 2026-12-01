@@ -12,6 +12,10 @@ Hola, 👋 I'm Myst, I'm currently working on a python reedition of the hunger g
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
+### Sunrise on the reaping quote 
+!["The arena, it's a killing machine. But all machines can be broken." — Wiress](https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight)
+
+
 ---
 [![](https://komarev.com/ghpvc/?username=myst-3-void&icon=0&color=0)](https://visitcount.itsvg.in)
 
