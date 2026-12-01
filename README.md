@@ -1,109 +1,18 @@
-<div align="center">
+# 💫 About Me:
+Hola, 👋 I'm Myst, I'm currently working on a python reedition of the hunger games ( it's going to be a simulator) along with a few other projects in flask and tkinter help is appreciated if you want to give any<br>i'm currently learning CSS, HTML, C#, C and C++ (yes i know it's a lot) <br>but 90% of my time ( not true) is spent gaming, i play a variety of games including COD, RL, and Minecraft <br>   <br>   
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · myst-3-void</sub></p>
-<h1>Myst</h1>
-<h2>Product-minded developer</h2>
-<p>hey guys I'm Myst</p>
-<p><strong>● Building and sharing work in public</strong></p>
 
-<p><a href="https://github.com/myst-3-void">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/329472147?u=4e480c74ecaaab11146f27c1c8b1d371127622df&amp;v=4" width="180" alt="Myst GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=myst-3-void&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=myst-3-void&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=myst-3-void&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<h2>What teams can evaluate quickly</h2>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Product-minded developer</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>1 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>4 contributions · 2 active days</p></td>
-</tr>
-</table>
+---
+[![](https://komarev.com/ghpvc/?username=myst-3-void&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<p><sub>hey guys I'm Myst</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=myst-3-void&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F329472147%3Fu%3D4e480c74ecaaab11146f27c1c8b1d371127622df%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=myst-3-void&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F329472147%3Fu%3D4e480c74ecaaab11146f27c1c8b1d371127622df%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Myst GitHub proof metrics" />
-</picture>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=myst-3-void&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F329472147%3Fu%3D4e480c74ecaaab11146f27c1c8b1d371127622df%26v%3D4&repos=myst-3-void%2Fmyst-3-void&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=myst-3-void&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F329472147%3Fu%3D4e480c74ecaaab11146f27c1c8b1d371127622df%26v%3D4&repos=myst-3-void%2Fmyst-3-void&v=recruiter-projects-1&mode=dark" width="100%" alt="Myst selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/myst-3-void/myst-3-void">myst-3-void</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/myst-3-void/myst-3-void">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=myst-3-void&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F329472147%3Fu%3D4e480c74ecaaab11146f27c1c8b1d371127622df%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=myst-3-void&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F329472147%3Fu%3D4e480c74ecaaab11146f27c1c8b1d371127622df%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Myst technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="100%" align="center"><sub>Language data will appear as public repositories are indexed.</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=myst-3-void&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F329472147%3Fu%3D4e480c74ecaaab11146f27c1c8b1d371127622df%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=myst-3-void&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F329472147%3Fu%3D4e480c74ecaaab11146f27c1c8b1d371127622df%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Myst contribution activity" />
-</picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/myst-3-void">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Myst · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
